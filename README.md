@@ -5,7 +5,7 @@
 ** The Netherlands (FIOD) is not even interested in catching these criminals! **
 ## THEY ARE AGAIN ATTACKING US BIG TIME, THROUGH YOUR COUNTRY!!
 ** Maybe someone from HIGH TECH CRIME TEAM that could get in touch with me?! **
-## YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD!
+## YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD!
 * I am still the owner of these domains and I got -all- the proof in my e-mail boxes!! *
 
 
