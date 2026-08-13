@@ -1,6 +1,7 @@
-## SesamID was in 2012 an authentication platform with VHOST/SSO/SECURE CONTAINERS via hardware tokens like Yubikey
-It used to be an iDP programmed in Perl and partially in Python, till they stole my disks in 2012.
+## SesamID was in 2012 an authentication platform with cutting edge
+## features: VHOST/SSO/SECURE CONTAINERS via hardware tokens like Yubikey
 
+It used to be an iDP programmed in Perl and partially in Python, till they stole my disks in 2012.
 I don't have the urge to recreate **SesamID** in Python, because there are alternatives enough available for that.
 
 ## These are the [SesamID] tools that I brought back in Python:
