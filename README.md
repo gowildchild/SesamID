@@ -1,14 +1,14 @@
-## SesamID was in 2012 an authentication platform with cutting edge
-## features: VHOST/SSO/SECURE CONTAINERS via hardware tokens like Yubikey
+## SesamID was in 2012 an authentication platform with cutting edge!
 
-It used to be an iDP programmed in Perl and partially in Python, till they stole my disks in 2012.
+# 1 | It used to be an iDP programmed in Perl and partially in Python, till they stole my disks in 2012.
 I don't have the urge to recreate **SesamID** in Python, because there are alternatives enough available for that.
+It had features like VHOST, SSO, secure containers via hardware tokens (like Yubikey), rotating OAUTH2 tokens, ... 
 
-## These are the [SesamID] tools that I brought back in Python:
+# 2 | These are the [SesamID] tools that I brought back in Python:
 1. Hashing and Signing consistency.
 2. Token Lifecycle Manipulation and enriching client_id's to be rotating (now through Argorithm & TACO)
 
-## These were the [SesamID] that I still might recreate: 
+# 3 | These were the [SesamID] that I still might recreate: 
 1. A full OAUTH2, PKCE and very universal signing library with hardware token support like Yubikey from any to any protocol
 2. Secure container creation, using, pruning, sharing and duplicating with hardware tokens. Zero Trust principle.
 3. Multi-Tenant, Multi-Company, Multi-User, VIRTUAL, SHADOW and VHOSTS with split and secure (encrypted) storage spaces
