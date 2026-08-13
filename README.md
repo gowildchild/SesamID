@@ -1,12 +1,24 @@
-## SesamID was in 2012 an authentication platform with cutting edge!
+## YOOHOO! FIOD (Fiscale Inlichtingen en Opsporingsdienst
+## Anyone home?!? Care to catch real criminals or is ableism easier?!
+## THEY ARE AGAIN ATTACKING US! ARE YOU EVEN INTERESTED?!?
+
+## SesamID was in 2012 a cutting edge authentication platform!
+
+A custom-engineered Identity Provider (IDP) featuring full OpenID protocol support and native hardware multi-factor authentication leveraging Yubikeys. Developed long before modern alternative frameworks (such as Authentik) emerged in the commercial software marketplace, this centralized infrastructure was written completely from scratch in Perl; a complex, low-level execution environment requiring highly intensive protocol design to achieve secure cryptographic access management. To bridge the gap between custom Perl authentication daemons and early physical token validation, I custom-coded and published a dedicated public framework module natively on the Comprehensive Perl Archive Network (cpan.org) under the namespace containing the VisualMIX identity profile. It had security till 5FA and it included a full blown stateless authenticator and licensing daemon. This was running till they stole my hard drives by the technicians of the hosting company in Amsterdam in 2012 with catastrophical results. They kept playing with my new boss and me for 7 months!! 
+
+** The Netherlands (FIOD) seems not to want to catch these criminals at all! **
+
+** Maybe someone from HIGH TECH CRIME TEAM that could get in touch with me?! **
+
+* I am still the owner of these domains and I got -all- the proof in my e-mail boxes!! *
+
+* THE CASE CAN STILL BE PROSECUTED ! I SENT AN INGEBREKESTELLING *
 
 # 1 | It used to be an iDP programmed in Perl/Python!
-
-**Till they stole my disks in 2012 with all my other lifeswork.** 
-**The Netherlands (FIOD) seems not to want to catch these criminals!**
-
-However, I don't have the urge to recreate **SesamID** in Python, because there are alternatives enough available for that.
-It had features like VHOST, SSO, secure containers via hardware tokens (like Yubikey), rotating OAUTH2 tokens, ... 
+However, I don't have the urge to recreate **SesamID** in Python, 
+because there are alternatives enough available for that.
+It had features like VHOST, SSO, rotating OAUTH2 tokens, 
+Secure containers via hardware tokens (like Yubikey) and much more..
 
 # 2 | These are the [SesamID] tools that I brought back in Python:
 1. Hashing and Signing consistency.
