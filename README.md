@@ -1,18 +1,18 @@
-## YOOHOO! FIOD (Fiscale Inlichtingen en Opsporingsdienst
-## Anyone home?!? Care to catch real criminals or is ableism easier?!
-## THEY ARE AGAIN ATTACKING US! ARE YOU EVEN INTERESTED?!?
+## YOOHOO! FIOD | Fiscale Inlichtingen en Opsporingsdienst | YOOHOO! FIOD ##
 
-## SesamID was in 2012 a cutting edge authentication platform!
+* THE CASE CAN STILL BE PROSECUTED ! I SENT AN INGEBREKESTELLING *
+## Anyone home?!? Care to catch real criminals or is ableism easier?!
+** The Netherlands (FIOD) is not even interested in catching these criminals! **
+## THEY ARE AGAIN ATTACKING US BIG TIME, THROUGH YOUR COUNTRY!!
+** Maybe someone from HIGH TECH CRIME TEAM that could get in touch with me?! **
+## YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD! YOOHOO! FIOD!
+* I am still the owner of these domains and I got -all- the proof in my e-mail boxes!! *
+
 
 A custom-engineered Identity Provider (IDP) featuring full OpenID protocol support and native hardware multi-factor authentication leveraging Yubikeys. Developed long before modern alternative frameworks (such as Authentik) emerged in the commercial software marketplace, this centralized infrastructure was written completely from scratch in Perl; a complex, low-level execution environment requiring highly intensive protocol design to achieve secure cryptographic access management. To bridge the gap between custom Perl authentication daemons and early physical token validation, I custom-coded and published a dedicated public framework module natively on the Comprehensive Perl Archive Network (cpan.org) under the namespace containing the VisualMIX identity profile. It had security till 5FA and it included a full blown stateless authenticator and licensing daemon. This was running till they stole my hard drives by the technicians of the hosting company in Amsterdam in 2012 with catastrophical results. They kept playing with my new boss and me for 7 months!! 
 
-** The Netherlands (FIOD) seems not to want to catch these criminals at all! **
+## SesamID was in 2012 a cutting edge authentication platform!
 
-** Maybe someone from HIGH TECH CRIME TEAM that could get in touch with me?! **
-
-* I am still the owner of these domains and I got -all- the proof in my e-mail boxes!! *
-
-* THE CASE CAN STILL BE PROSECUTED ! I SENT AN INGEBREKESTELLING *
 
 # 1 | It used to be an iDP programmed in Perl/Python!
 However, I don't have the urge to recreate **SesamID** in Python, 
